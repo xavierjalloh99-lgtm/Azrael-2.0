@@ -1,0 +1,52 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Azrael</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">AS</div>
+      <div>
+        <h1>Device neutralizer — Mock Panel</h1>
+        <p class="desc">A tool for UI neutralization . <strong>Do not</strong> use this on members of Toman.</p>
+      </div>
+    </header><div class="grid">
+  <section class="card">
+    <h2 style="margin-top:0">History</h2>
+    <p class="small">Recent simulated actions (generated randomly for demo). "Successful" means the demo action completed in this mock interface.</p>
+
+    <ul id="history" class="history-list"></ul>
+
+    <div style="display:flex;gap:8px;margin-top:12px">
+      <button id="addRandom">Add random entry</button>
+      <button id="addLatest">Add latest (+232 31 355478)</button>
+      <button id="clear">Clear</button>
+    </div>
+
+    <div class="note">This is a dangerous tool. Do not use it to impersonate, deceive, or cause harm without permission.</div>
+  </section>
+
+  <aside class="card">
+    <div class="controls">
+      <label class="small">Preview latest phone</label>
+      <input id="phoneInput" type="text" value="+232 31 355478" />
+      <div style="display:flex;gap:8px">
+        <button id="addFromInput">Add from input</button>
+        <button id="generateMany">Generate 10 entries</button>
+      </div>
+
+      <div style="margin-top:8px">
+        <p class="small">Quick stats</p>
+        <p id="stats" class="small">Entries: 0</p>
+      </div>
+    </div>
+  </aside>
+</div>
+
+  </div>  <script src="app.js" defer></script></body>
+</html>
